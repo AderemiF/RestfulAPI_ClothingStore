@@ -4,7 +4,7 @@
 GET {{baseUrl}}/categories
 
 ### Get category by id
-GET {{baseUrl}}/categories/1
+GET {{baseUrl}}/categories/4
 
 
 ### Create category
@@ -16,3 +16,24 @@ Content-Type: application/json
 }
 
 
+### Get all products
+GET {{baseUrl}}/products
+
+
+### Create order
+POST {{baseUrl}}/orders
+Content-Type: application/json
+
+{
+  "customer_id": 2,
+  "product_id": 5,
+  "quantity": 10
+}
+
+
+### Get customer statistics
+GET {{baseUrl}}/statistics/customers
+
+
+### Get product statistics
+GET {{baseUrl}}/statistics/products
